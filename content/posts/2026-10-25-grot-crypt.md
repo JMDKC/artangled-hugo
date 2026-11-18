@@ -1,5 +1,5 @@
 ---
-title: "Grot | The Crypt "
+title: "Grot | The Crypt"
 date: 2026-10-25
 slug: "/grot-crypt"
 tags:
