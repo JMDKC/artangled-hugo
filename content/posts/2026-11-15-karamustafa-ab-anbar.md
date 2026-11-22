@@ -8,9 +8,9 @@ tags:
   - London
 ---
 
-[Remains of a Forgotten Promise](https://ab-anbar.com/exhibitions/70-gulsun-karamustafa-remains-of-a-forgotten-promise/press_release_text/) is the largest UK show to date from Gülsün Karamustafa, a veteran Turkish multimedia artist. The show is impressive from the outside. Ominous hollow plastic pillars and chandeliers stand in the window, clad in barbed wire.
+[Remains of a Forgotten Promise](https://ab-anbar.com/exhibitions/70-gulsun-karamustafa-remains-of-a-forgotten-promise/press_release_text/) is the largest UK exhibition to date from Gülsün Karamustafa, a veteran Turkish multimedia artist. The show drew me in from outside the gallery. Hollow plastic pillars loom menacingly, just inside. They're partly lit by elaborate barbed wire-clad chandeliers.
 
-In the floor below, a series of narrow, interlinked spaces, there are re-touched posters from the Ottoman past; a video about a visitor to a hammam; cheap trinkets from Istanbul markets, each on its own pillar. They collectively illustrate the tension around waves of migration to Karamustafa’s home city - from the perspective of an outsider.
+Down the stairs to the floor below, through a series of narrow, interlinked spaces, there are re-touched posters from the Ottoman past; a video about a visitor to a hammam; cheap trinkets from Istanbul markets, each on its own pillar. The works collectively illustrate the tension around waves of migration to Karamustafa’s home city - from the perspective of an outsider.
 
 ![Gülsün Karamustafa ‘Promised Paintings’ (2015)](/karamustafa-ab-anbar-1.jpeg)
 _Promised Paintings_ (2015)

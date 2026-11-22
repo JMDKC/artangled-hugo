@@ -15,8 +15,8 @@ The art in this exhibition, curated by As/If, was negligible. But the atmosphere
 
 ![Grot at The Crypt (installation view)](/grot-crypt-1.jpeg)
 
-What of the actual art? Not much to say. I enjoyed Reuben Yoell’s Maurizio Cattelan tribute, a bare toilet bowl filled with wooden eggs. A face-down partially-open laptop down one side passage blared out slurping sounds (Ian Williamson’s _After the Swamp)._
+What of the actual art? Not much to say. I enjoyed Reuben Yoell’s Maurizio Cattelan tribute, a bare toilet bowl filled with wooden eggs. Down another passage nearby, I found a face-down partially-open laptop down one side passage blared out slurping sounds (Ian Williamson’s _After the Swamp)._
 
-But by the time I’d reached the back of the crypt, watching clip-job projected videos of cat and dog memes on the damp brick walls (_Free Lobotomies_, apt title), I was ready to leave. On one hand, a grotty way to celebrate Frieze Week; on the other, a diverting 10 minutes in a memorable space.
+But by the time I’d reached the back of the crypt, watching clip-job projected videos of cat and dog memes on the damp brick walls (_Free Lobotomies_, apt title), I was ready to leave. On one hand, a grotty way to celebrate Frieze Week; on the other, a diverting 20 minutes in a memorable space.
 
 _Grot is at The Crypt (London). October 15 - October 22_
