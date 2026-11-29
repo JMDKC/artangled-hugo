@@ -10,9 +10,9 @@ tags:
 
 I recognised it immediately on entering [this exhibition at Hazlitt Holland-Hibbert](https://hh-h.com/exhibitions/45-bridget-riley/). _Cascando_, from 2015, was shown at a Bridget Riley exhibition at David Zwirner in January 2018. It was the subject of [my first Artangled post](https://artangled.com/posts/riley-zwirner/). I immediately decided to write about it this week, the circular moment too striking to resist.
 
-The title of the Zwirner show was _Recent Paintings_. It is outdated. They are not that recent any more. Almost a decade has passed.
+The title of the Zwirner show, from eight winters ago, was _Recent Paintings_. Not recent any more. But then again, Riley has worked within strict (patterned) parameters since the 60s, so it's not like we are missing out on a radical recent shift.
 
-With this work, as ever, the biggest fascination is finding evidence of the hand made. From a distance, the pattern looks machine-made. Close up, there is the odd bobble and a visible brush stroke, made by one of Riley's assistants in executing the work.
+With this work, as ever with Riley's apparently machine-tooled patterns, the biggest fascination is finding evidence of the hand made. From a distance, the pattern looks machine-made. Close up, there is the odd bobble and a visible brush stroke, made by one of Riley's assistants in executing the work.
 
 ![Bridget Riley 'Cascando' (2015)](/riley-zwirner-0118.jpg)
 

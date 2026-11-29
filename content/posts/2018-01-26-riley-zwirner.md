@@ -12,7 +12,7 @@ New year, new blockbuster at Zwirner. This time, it's Op Art queen Bridget Riley
 
 It's based around two themes: her return to the black and white patterns that made her name in the 60s, and her more recent disc paintings. What the two styles have in common is formal rigour, the impression of movement and disorientation. You could say her work, taken as a whole, form an inquiry into the constituent elements of painting. Or you could say that, taken individually, they make very superior decorations.
 
-![Cascando](/riley-zwirner-0118.jpg)
+![Bridget Riley 'Cascando' (2015)](/riley-zwirner-0118.jpg)
 
 The large black and white canvases - and huge wall painting - on the ground floor are based around a triangle pattern: triangles with two straight sides and a wavy side. The effect is like radio static, animating the shapes. Maybe because I have astigmatism, it seemed to have a border of an accent colour on the curved edge. They are literally hard to look at, impossible to focus on. A couple of my fellow observers blinked, stretched their eyes, rubbed them, tried to re-focus. And then gave up, I guess.
 
@@ -20,4 +20,4 @@ Intellectual inquiry or pretty pattern? Some grumpy critics [accuse her of makin
 
 The upper floors are the 'Measure for Measure' series [also shown at Max Hetzler in Paris last year](http://maxhetzler.com/exhibitions/bridget-riley-measure-measurenew-disc-paintings-2017/press-en/): coloured discs, again with a large wall painting and smaller canvases. Though at the Zwirner show, unlike there, they were contextualised by a couple of stunning early works. The highlight's back on the ground floor though: the large triangle pictures - neither for sale - called 'Quiver' and 'Cascando'. Overall, the show feels like a real event. Something for recent times, not a 60s curio.
 
-*Bridget Riley: Recent Paintings 2014 - 2017 is at David Zwirner (London). January 19 — March 10, 2018.*
+_Bridget Riley: Recent Paintings 2014 - 2017 is at David Zwirner (London). January 19 — March 10, 2018._
